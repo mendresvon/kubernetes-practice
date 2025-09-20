@@ -1,2 +1,4 @@
 node_modules
 npm-debug.log
+kubectl
+minikube-darwin-arm64
